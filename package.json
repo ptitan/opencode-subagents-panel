@@ -1,0 +1,21 @@
+{
+  "name": "subagents-panel",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "OpenCode V2 TUI plugin that shows the open session's sub-agents in the sidebar: agent, actual model, status, tokens, and cost",
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "scripts": {
+    "typecheck": "cd dev && ./node_modules/.bin/tsc -p tsconfig.json",
+    "test": "cd dev && bun test ../test"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "2.4.2",
+    "@opentui/core": ">=0.8.4",
+    "@opentui/solid": ">=0.8.4",
+    "solid-js": ">=1.9.0"
+  }
+}

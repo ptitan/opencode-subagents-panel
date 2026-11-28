@@ -1,0 +1,26 @@
+{
+  // Type checking only: types come from dev/node_modules, which src/
+  // cannot resolve at runtime (see package.json).
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "jsxImportSource": "@opentui/solid",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["bun"],
+    "typeRoots": ["./node_modules/@types"],
+    "baseUrl": ".",
+    "paths": {
+      "@opencode/plugin/tui": ["./node_modules/@opencode/plugin/dist/tui/index.d.ts"],
+      "@opencode/client": ["./node_modules/@opencode/client/dist/promise/index.d.ts"],
+      "solid-js": ["./node_modules/solid-js/types/index.d.ts"],
+      "solid-js/store": ["./node_modules/solid-js/store/types/index.d.ts"],
+      "@opentui/solid/jsx-runtime": ["./node_modules/@opentui/solid/jsx-runtime.d.ts"],
+      "@opentui/solid/jsx-dev-runtime": ["./node_modules/@opentui/solid/jsx-dev-runtime.d.ts"]
+    }
+  },
+  "include": ["../src/**/*.ts", "../src/**/*.tsx", "../test/**/*.ts"]
+}
